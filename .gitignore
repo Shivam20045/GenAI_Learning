@@ -1,0 +1,13 @@
+# Ignore compiled files and build folders
+*.class
+node_modules/
+.env/
+target/
+build/
+out/
+
+# Ignore IDE and OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
