@@ -9,8 +9,13 @@ while(true){
   }else{
     const interaction = await ai.interactions.create({
     model: "gemini-3.8-flash",
-    system_instruction:`My name is Shivam}`,
+    system_instruction:`My name is Shivam and i am a MCA Student}`,
     input: question,
+    generation_config: {
+      max_output_tokens: 300,
+      thinking_level: "low"
+    }
+    
     });
     console.log(interaction.output_text);
   }
